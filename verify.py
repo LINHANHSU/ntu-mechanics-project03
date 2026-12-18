@@ -64,4 +64,4 @@ omd = -(v/a)*Z                              # rolls toward +x without slipping
 top_about_contact = omd.cross(2*a*Y)
 top_center = v*X + omd.cross(a*Y)
 ok(top_about_contact - 2*v*X, 'disk: pure rotation about contact point gives 2v')
-ok(top_center - 2*v*X, 'disk: translation of centre + rotation about centre gives 2v')
+ok(top_center - 2*v*X, 'disk: translation of center + rotation about center gives 2v')
